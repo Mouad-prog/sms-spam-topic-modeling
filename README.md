@@ -76,6 +76,7 @@ Spam F1-score: 93.85%
 
 ## Repository structure
 
+```text
 sms-spam-topic-modeling/
 ├── scripts/
 │   ├── prepare_data.py
@@ -88,6 +89,7 @@ sms-spam-topic-modeling/
 ├── requirements.txt
 ├── README.md
 └── .gitignore
+```
 
 ## How to run
 
